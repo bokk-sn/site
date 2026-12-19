@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bokk – recharge partagée au Sénégal</title>
+<meta name="claude:search" content="Site vitrine de Bokk, service de recharge partagée pour véhicules électriques au Sénégal. Les conducteurs de motos, tricycles et voitures trouvent une prise chez un commerce ou un particulier, la réservent et la paient par mobile money ; les hôtes proposent leur prise et sont payés. Page d'accueil verte et jaune avec une illustration de rue, étapes, offre hôtes et inscription.">
+<meta name="description" content="Bokk : rechargez votre moto, tricycle ou voiture électrique chez un voisin à Dakar. Réservez et payez avec Wave ou Orange Money. Proposez votre prise et gagnez de l'argent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--green:#0F6B4F;--sun:#F5B700;--bg:light-dark(#FFFFFF,#0F1A16);--sand:light-dark(#F4EFE3,#16231E);--ink:light-dark(#16221D,#EEF2EC);--soft:light-dark(#4A5550,#B9C4BE);--line:light-dark(#E2DCCD,#2A3A33);--field:light-dark(#0F6B4F,#0C4E3A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;letter-spacing:-.01em}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:14px;font-weight:600;text-decoration:none;font-size:16px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:1px;text-decoration:none;font-family:Outfit;font-weight:800;font-size:28px;color:var(--ink)}
+nav{display:flex;gap:clamp(12px,3vw,28px);align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav .btn{min-height:44px;padding:0 18px;background:var(--green);color:#fff}
+@media(max-width:640px){nav a:not(.btn){display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Bokk, accueil">b<svg width="46" height="28" viewBox="0 0 120 72" aria-hidden="true"><circle cx="42" cy="38" r="24" fill="none" stroke="#0F6B4F" stroke-width="11"/><circle cx="78" cy="38" r="24" fill="none" stroke="#F5B700" stroke-width="11"/><path d="M60 22 A24 24 0 0 1 66 38" fill="none" stroke="#0F6B4F" stroke-width="11"/><path d="M82 25 L71 41 H78 L75 52 L87 35 H80 Z" fill="#0F6B4F"/></svg>kk</a>
+    <nav aria-label="Navigation principale">
+      <a href="#conducteurs">Conducteurs</a>
+      <a href="#hotes">Hôtes</a>
+      <a href="#confiance">Paiement et sécurité</a>
+      <a class="btn" href="#rejoindre">Rejoindre Bokk</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--field);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(40px,7vw,88px)}
+.hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;letter-spacing:-.02em}
+.hero p{font-size:clamp(17px,2vw,20px);color:#E3F0EA;margin-top:20px;max-width:34ch}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero .ctas .a{background:var(--sun);color:#16221D}
+.hero .ctas .b{border:2px solid #fff;color:#fff}
+.hero small{display:block;margin-top:20px;color:#BFD9CD;font-size:14px}
+.scene{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Rechargez chez un voisin.</h1>
+      <p>Bokk vous trouve une prise près de vous, chez un commerçant, un garage ou un particulier. Vous réservez, vous payez avec Wave ou Orange Money, vous branchez.</p>
+      <div class="ctas">
+        <a class="btn a" href="#rejoindre">Je cherche une prise</a>
+        <a class="btn b" href="#hotes">Je propose ma prise</a>
+      </div>
+      <small>Bientôt à Dakar. Motos, tricycles et voitures électriques.</small>
+    </div>
+    <svg class="scene" viewBox="0 0 640 480" role="img" aria-label="Une boutique de quartier partage sa prise : une moto et une voiture électriques s'y rechargent">
+      <circle cx="520" cy="96" r="58" fill="#F5B700"/>
+      <rect x="0" y="392" width="640" height="88" fill="#0A4F3A"/>
+      <rect x="0" y="388" width="640" height="8" fill="#E8DFCB" opacity=".35"/>
+      <!-- boutique -->
+      <rect x="60" y="150" width="300" height="242" fill="#F4EFE3"/>
+      <rect x="44" y="132" width="332" height="30" rx="4" fill="#E8DFCB"/>
+      <rect x="80" y="176" width="260" height="44" rx="6" fill="#0F6B4F"/>
+      <text x="210" y="206" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="24" fill="#fff">Garage Mermoz</text>
+      <rect x="84" y="240" width="110" height="152" fill="#C9BFA9"/>
+      <rect x="92" y="248" width="94" height="144" fill="#B5AA92"/>
+      <rect x="214" y="240" width="122" height="88" rx="4" fill="#9CC9B6"/>
+      <path d="M214 284h122M275 240v88" stroke="#F4EFE3" stroke-width="4"/>
+      <!-- auvent -->
+      <path d="M204 228h140l-12 12H216z" fill="#F5B700"/>
+      <!-- prise -->
+      <rect x="300" y="336" width="34" height="40" rx="6" fill="#fff" stroke="#16221D" stroke-width="3"/>
+      <circle cx="311" cy="356" r="3" fill="#16221D"/><circle cx="323" cy="356" r="3" fill="#16221D"/>
+      <!-- câble vers la moto -->
+      <path d="M317 376 C317 420 380 420 404 376" fill="none" stroke="#16221D" stroke-width="5" stroke-linecap="round"/>
+      <!-- moto électrique -->
+      <g transform="translate(380 300)">
+        <circle cx="30" cy="80" r="24" fill="none" stroke="#16221D" stroke-width="9"/>
+        <circle cx="130" cy="80" r="24" fill="none" stroke="#16221D" stroke-width="9"/>
+        <path d="M30 80 L62 38 H112 L130 80" fill="none" stroke="#16221D" stroke-width="8" stroke-linejoin="round"/>
+        <rect x="56" y="30" width="62" height="22" rx="8" fill="#F5B700"/>
+        <path d="M112 38 L120 6 H138" fill="none" stroke="#16221D" stroke-width="7" stroke-linecap="round"/>
+        <path d="M86 34 L80 46 H87 L84 54 L93 42 H86 Z" fill="#0F6B4F"/>
+      </g>
+      <!-- voiture électrique -->
+      <g transform="translate(500 330)">
+        <path d="M0 40 Q8 8 44 6 H96 Q124 8 140 40 V62 H0 Z" fill="#E3F0EA"/>
+        <rect x="30" y="14" width="76" height="24" rx="6" fill="#0A4F3A"/>
+        <circle cx="30" cy="64" r="15" fill="#16221D"/><circle cx="112" cy="64" r="15" fill="#16221D"/>
+      </g>
+      <!-- bulle « réservée » -->
+      <g transform="translate(408 214)">
+        <rect width="168" height="56" rx="14" fill="#fff"/>
+        <path d="M30 56 l10 14 l10 -14z" fill="#fff"/>
+        <circle cx="28" cy="28" r="11" fill="#0F6B4F"/>
+        <path d="M22 28 l5 5 l9 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="48" y="25" font-family="Inter,sans-serif" font-weight="600" font-size="15" fill="#16221D">Prise réservée</text>
+        <text x="48" y="44" font-family="Inter,sans-serif" font-size="13" fill="#4A5550">14:00 – 16:00, payé</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<style>
+.band{padding-block:clamp(56px,8vw,96px)}
+.lead{color:var(--soft);font-size:18px;max-width:60ch;margin-top:14px}
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{counter-increment:s;border-top:4px solid var(--green);padding-top:16px}
+.steps li::before{content:counter(s);font-family:Outfit;font-weight:800;font-size:40px;color:var(--green);line-height:1;display:block;margin-bottom:10px}
+.steps h3{font-size:21px;margin-bottom:8px}
+.steps p{color:var(--soft);font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="conducteurs" class="band">
+  <div class="wrap">
+    <h2>Pour les conducteurs</h2>
+    <p class="lead">Plus besoin de chercher une borne qui n'existe pas encore dans votre quartier. Les prises Bokk sont chez les gens et les commerces, là où vous passez déjà.</p>
+    <ol class="steps">
+      <li><h3>Trouvez</h3><p>La carte montre les prises autour de vous, compatibles avec votre moto, tricycle ou voiture, et disponibles maintenant.</p></li>
+      <li><h3>Réservez</h3><p>Choisissez l'heure et la durée, à partir d'une heure. Le prix total s'affiche avant de payer.</p></li>
+      <li><h3>Payez</h3><p>Avec Wave ou Orange Money. Si la recharge ne peut pas avoir lieu, vous êtes remboursé.</p></li>
+      <li><h3>Branchez</h3><p>Sur place, suivez les consignes d'accès de l'hôte, rechargez, puis laissez un avis.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.host{background:var(--sun);color:#16221D}
+.host .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.host .lead{color:#3A3420}
+.share{background:#16221D;color:#fff;border-radius:22px;padding:clamp(22px,3vw,32px)}
+.share .big{font-family:Outfit;font-weight:800;font-size:clamp(64px,9vw,104px);line-height:1;color:var(--sun)}
+.share .bar{display:flex;height:20px;border-radius:10px;overflow:hidden;margin:20px 0 10px}
+.share .bar span:first-child{width:90%;background:var(--sun)}.share .bar span:last-child{width:10%;background:#4F8F78}
+.share .legend{display:flex;justify-content:space-between;font-size:14px;color:#C9D6D0}
+.host ul{margin:24px 0 0;padding-left:20px;display:grid;gap:8px}
+.host .btn{background:#16221D;color:#fff;margin-top:28px}
+@media(max-width:820px){.host .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="hotes" class="band host">
+  <div class="wrap">
+    <div>
+      <h2>Votre prise peut vous rapporter de l'argent</h2>
+      <p class="lead">Boutique, garage, hôtel, station ou maison : si vous avez une prise accessible, proposez-la aux conducteurs électriques du quartier.</p>
+      <ul>
+        <li>Vous fixez votre prix à l'heure et vos horaires.</li>
+        <li>En cas de coupure de courant, un bouton masque votre prise et rembourse les réservations.</li>
+        <li>Chaque prise est vérifiée par l'équipe Bokk avant d'apparaître sur la carte.</li>
+        <li>Vos gains vous sont versés chaque semaine sur Wave ou Orange Money.</li>
+      </ul>
+      <a class="btn" href="#rejoindre">Proposer ma prise</a>
+    </div>
+    <div class="share" aria-label="Répartition de chaque recharge : 90 % pour l'hôte, 10 % pour Bokk">
+      <div class="big">90 %</div>
+      <p>de chaque recharge vont à l'hôte. Bokk garde 10 % pour faire tourner le service.</p>
+      <div class="bar" aria-hidden="true"><span></span><span></span></div>
+      <div class="legend"><span>Pour vous</span><span>Bokk</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.trust{background:var(--sand)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:40px}
+.grid3 h3{font-size:22px;margin:14px 0 8px}
+.grid3 p{color:var(--soft);font-size:16px}
+.ico{width:48px;height:48px;border-radius:14px;background:var(--green);display:grid;place-items:center}
+@media(max-width:820px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="confiance" class="band trust">
+  <div class="wrap">
+    <h2>Payé, vérifié, remboursé si besoin</h2>
+    <div class="grid3">
+      <div>
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+        <h3>Mobile money</h3>
+        <p>Paiement avec Wave ou Orange Money, sans carte bancaire. L'argent n'est versé à l'hôte qu'une fois la recharge terminée.</p>
+      </div>
+      <div>
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+        <h3>Prises vérifiées</h3>
+        <p>Chaque prise affiche la date de sa dernière vérification sur place. Au-delà de 90 jours, elle est signalée comme ancienne.</p>
+      </div>
+      <div>
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></div>
+        <h3>Annulation claire</h3>
+        <p>Annulation gratuite jusqu'à une heure avant. Si l'hôte refuse ou si le courant est coupé, vous êtes remboursé en entier.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.vehicles .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.vehicles .row span{border:2px solid var(--green);border-radius:999px;padding:10px 18px;font-weight:600}
+.public{margin-top:40px;border-left:6px solid var(--sun);padding:6px 0 6px 20px;color:var(--soft);max-width:70ch}
+.public a{color:var(--ink);font-weight:600}
+</style>
+<section class="band vehicles">
+  <div class="wrap">
+    <h2>Pensé pour les deux-roues aussi</h2>
+    <p class="lead">Une moto ou un tricycle électrique se recharge sur une prise ordinaire. Chaque prise Bokk indique les véhicules qu'elle accepte et ses prises disponibles.</p>
+    <div class="row"><span>Motos électriques</span><span>Tricycles</span><span>Voitures</span><span>Prise domestique</span><span>Type 2</span><span>GB/T</span></div>
+    <p class="public">Vous cherchez une borne publique rapide ? Bokk ne les recense pas : consultez <a href="https://chargeeey.com">Chargeeey</a>, l'annuaire des bornes publiques vérifiées au Sénégal.</p>
+  </div>
+</section>
+
+<style>
+.join{background:var(--field);color:#fff}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.join .lead{color:#E3F0EA}
+form{background:#fff;color:#16221D;border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{font:inherit;font-size:16px;min-height:48px;border:1px solid #CFC7B4;border-radius:12px;padding:0 14px;background:#fff;color:#16221D}
+input:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:1px}
+fieldset{border:0;padding:0;margin:0;display:flex;gap:10px;flex-wrap:wrap}
+legend{font-weight:600;font-size:15px;margin-bottom:6px}
+fieldset label{display:flex;align-items:center;gap:8px;border:1px solid #CFC7B4;border-radius:12px;padding:0 14px;min-height:48px;font-weight:500;cursor:pointer}
+fieldset input{min-height:auto;width:18px;height:18px;accent-color:#0F6B4F}
+form .btn{background:var(--green);color:#fff;border:0;cursor:pointer;width:100%}
+.note{font-size:13px;color:#4A5550}
+#done{display:none;font-weight:600;color:#0F6B4F}
+@media(max-width:820px){.join .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="rejoindre" class="band join">
+  <div class="wrap">
+    <div>
+      <h2>Soyez parmi les premiers à Dakar</h2>
+      <p class="lead">Bokk ouvre d'abord à Dakar et sa banlieue. Laissez votre prénom et votre quartier : nous vous écrivons sur WhatsApp dès l'ouverture, ou pour vérifier votre prise si vous êtes hôte.</p>
+    </div>
+    <form id="f" novalidate>
+      <fieldset>
+        <legend>Je suis</legend>
+        <label><input type="radio" name="profil" id="p-cond" value="conducteur" checked> Conducteur</label>
+        <label><input type="radio" name="profil" id="p-hote" value="hôte"> Hôte, j'ai une prise</label>
+      </fieldset>
+      <label for="prenom">Prénom<input id="prenom" name="prenom" autocomplete="given-name" required></label>
+      <label for="quartier">Quartier<input id="quartier" name="quartier" placeholder="Mermoz, Parcelles, Plateau…" required></label>
+      <label for="vehicule">Véhicule ou type de lieu
+        <select id="vehicule" name="vehicule">
+          <option>Moto électrique</option><option>Tricycle électrique</option><option>Voiture électrique</option>
+          <option>Commerce ou garage</option><option>Hôtel ou station</option><option>Maison</option>
+        </select>
+      </label>
+      <button class="btn" type="submit">Envoyer sur WhatsApp</button>
+      <p id="done" role="status">WhatsApp s'ouvre avec votre message. Il ne reste qu'à l'envoyer.</p>
+      <p class="note">Le bouton ouvre WhatsApp avec un message pré-rempli. Rien n'est enregistré sur ce site.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{padding-block:36px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Bokk. « Bokk » veut dire partager, en wolof.</span>
+    <span>Recharge partagée pour véhicules électriques, Dakar, Sénégal.</span>
+  </div>
+</footer>
+
+<script>
+{
+  // Numéro WhatsApp de Bokk, format international sans + ni espaces
+  const WHATSAPP = '221000000000';
+  const f = document.getElementById('f');
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const prenom = f.prenom.value.trim();
+    const quartier = f.quartier.value.trim();
+    if (!prenom) { f.prenom.focus(); return; }
+    if (!quartier) { f.quartier.focus(); return; }
+    const profil = f.profil.value;
+    const msg = `Bonjour Bokk, je m'appelle ${prenom} (${quartier}). Je suis ${profil} : ${f.vehicule.value}. Je veux être prévenu(e) de l'ouverture.`;
+    const a = document.createElement('a');
+    a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+    a.target = '_blank'; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    document.getElementById('done').style.display = 'block';
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#prenom,#quartier,#vehicule,#p-cond,#p-hote').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
