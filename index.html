@@ -69,7 +69,7 @@ nav .btn{min-height:44px;padding:0 18px;background:var(--green);color:#fff}
       </div>
       <small>Bientôt à Dakar. Motos, tricycles et voitures électriques.</small>
     </div>
-    <svg class="scene" viewBox="0 0 640 480" role="img" aria-label="Une boutique de quartier partage sa prise : une moto et une voiture électriques s'y rechargent">
+    <svg class="scene" viewBox="0 0 640 480" role="img" aria-label="Une boutique de quartier affiche l'autocollant Prise Bokk et partage sa prise : une moto et une voiture électriques s'y rechargent">
       <circle cx="520" cy="96" r="58" fill="#F5B700"/>
       <rect x="0" y="392" width="640" height="88" fill="#0A4F3A"/>
       <rect x="0" y="388" width="640" height="8" fill="#E8DFCB" opacity=".35"/>
@@ -77,13 +77,20 @@ nav .btn{min-height:44px;padding:0 18px;background:var(--green);color:#fff}
       <rect x="60" y="150" width="300" height="242" fill="#F4EFE3"/>
       <rect x="44" y="132" width="332" height="30" rx="4" fill="#E8DFCB"/>
       <rect x="80" y="176" width="260" height="44" rx="6" fill="#0F6B4F"/>
-      <text x="210" y="206" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="24" fill="#fff">Garage Mermoz</text>
+      <text x="210" y="206" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="24" fill="#fff">Boutique</text>
       <rect x="84" y="240" width="110" height="152" fill="#C9BFA9"/>
       <rect x="92" y="248" width="94" height="144" fill="#B5AA92"/>
       <rect x="214" y="240" width="122" height="88" rx="4" fill="#9CC9B6"/>
       <path d="M214 284h122M275 240v88" stroke="#F4EFE3" stroke-width="4"/>
       <!-- auvent -->
       <path d="M204 228h140l-12 12H216z" fill="#F5B700"/>
+      <!-- autocollant « Prise Bokk » -->
+      <g transform="translate(232 340)">
+        <rect width="58" height="34" rx="7" fill="#fff" stroke="#0F6B4F" stroke-width="2"/>
+        <circle cx="16" cy="13" r="6" fill="none" stroke="#0F6B4F" stroke-width="3"/>
+        <circle cx="24" cy="13" r="6" fill="none" stroke="#F5B700" stroke-width="3"/>
+        <text x="29" y="29" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="8" fill="#16221D">Prise Bokk</text>
+      </g>
       <!-- prise -->
       <rect x="300" y="336" width="34" height="40" rx="6" fill="#fff" stroke="#16221D" stroke-width="3"/>
       <circle cx="311" cy="356" r="3" fill="#16221D"/><circle cx="323" cy="356" r="3" fill="#16221D"/>
@@ -226,6 +233,8 @@ nav .btn{min-height:44px;padding:0 18px;background:var(--green);color:#fff}
 .join{background:var(--field);color:#fff}
 .join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
 .join .lead{color:#E3F0EA}
+.soon{background:#fff;color:#16221D;border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:12px}
+.soon-t{font-family:Outfit;font-weight:800;font-size:clamp(24px,3vw,30px);color:#0F6B4F}
 form{background:#fff;color:#16221D;border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
 label{display:grid;gap:6px;font-weight:600;font-size:15px}
 input,select{font:inherit;font-size:16px;min-height:48px;border:1px solid #CFC7B4;border-radius:12px;padding:0 14px;background:#fff;color:#16221D}
@@ -243,26 +252,13 @@ form .btn{background:var(--green);color:#fff;border:0;cursor:pointer;width:100%}
   <div class="wrap">
     <div>
       <h2>Soyez parmi les premiers à Dakar</h2>
-      <p class="lead">Bokk ouvre d'abord à Dakar et sa banlieue. Laissez votre prénom et votre quartier : nous vous écrivons sur WhatsApp dès l'ouverture, ou pour vérifier votre prise si vous êtes hôte.</p>
+      <p class="lead">Bokk ouvre d'abord à Dakar et sa banlieue. Conducteurs et hôtes pourront bientôt s'inscrire ici, avant l'arrivée de l'application.</p>
     </div>
-    <form id="f" novalidate>
-      <fieldset>
-        <legend>Je suis</legend>
-        <label><input type="radio" name="profil" id="p-cond" value="conducteur" checked> Conducteur</label>
-        <label><input type="radio" name="profil" id="p-hote" value="hôte"> Hôte, j'ai une prise</label>
-      </fieldset>
-      <label for="prenom">Prénom<input id="prenom" name="prenom" autocomplete="given-name" required></label>
-      <label for="quartier">Quartier<input id="quartier" name="quartier" placeholder="Mermoz, Parcelles, Plateau…" required></label>
-      <label for="vehicule">Véhicule ou type de lieu
-        <select id="vehicule" name="vehicule">
-          <option>Moto électrique</option><option>Tricycle électrique</option><option>Voiture électrique</option>
-          <option>Commerce ou garage</option><option>Hôtel ou station</option><option>Maison</option>
-        </select>
-      </label>
-      <button class="btn" type="submit">Envoyer sur WhatsApp</button>
-      <p id="done" role="status">WhatsApp s'ouvre avec votre message. Il ne reste qu'à l'envoyer.</p>
-      <p class="note">Le bouton ouvre WhatsApp avec un message pré-rempli. Rien n'est enregistré sur ce site.</p>
-    </form>
+    <div class="soon">
+      <p class="soon-t">Inscriptions bientôt ouvertes</p>
+      <p>Bokk se prépare à Dakar. Les inscriptions des conducteurs et des hôtes ouvriront ici, ainsi que l'application mobile.</p>
+      <p class="note">Vous êtes un commerce, un garage, un hôtel ou une flotte et souhaitez être parmi les premiers hôtes ? Revenez très vite sur bokk.site.</p>
+    </div>
   </div>
 </section>
 
@@ -277,27 +273,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </footer>
 
-<script>
-{
-  // Numéro WhatsApp de Bokk, format international sans + ni espaces
-  const WHATSAPP = '221000000000';
-  const f = document.getElementById('f');
-  f.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const prenom = f.prenom.value.trim();
-    const quartier = f.quartier.value.trim();
-    if (!prenom) { f.prenom.focus(); return; }
-    if (!quartier) { f.quartier.focus(); return; }
-    const profil = f.profil.value;
-    const msg = `Bonjour Bokk, je m'appelle ${prenom} (${quartier}). Je suis ${profil} : ${f.vehicule.value}. Je veux être prévenu(e) de l'ouverture.`;
-    const a = document.createElement('a');
-    a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
-    a.target = '_blank'; a.rel = 'noopener';
-    document.body.appendChild(a); a.click(); a.remove();
-    document.getElementById('done').style.display = 'block';
-  });
-}
-</script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#prenom,#quartier,#vehicule,#p-cond,#p-hote').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
