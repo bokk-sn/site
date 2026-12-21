@@ -343,10 +343,21 @@ form .btn{background:var(--green);color:#fff;border:0;cursor:pointer;width:100%}
 footer{padding-block:36px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </style>
+
+<style>
+.wa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:50;display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:700;font-size:16px;text-decoration:none;padding:14px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(22,34,29,.25)}
+.wa:hover{background:#1FB959}.wa:focus-visible{outline:3px solid #16221D;outline-offset:3px}
+.wa svg{flex:none}
+@media(max-width:520px){.wa span{display:none}.wa{padding:16px}}
+</style>
+<a class="wa" href="https://wa.me/221775313548?text=Bonjour%20Bokk%2C%20" target="_blank" rel="noopener" aria-label="Contacter le support Bokk sur WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.1A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg>
+  <span>Support WhatsApp</span>
+</a>
 <footer>
   <div class="wrap">
     <span>© 2026 Bokk. « Bokk » veut dire partager, en wolof.</span>
-    <a href="https://wa.me/221775313548?text=Bonjour%20Bokk%2C%20" style="color:var(--green);font-weight:600">Nous écrire sur WhatsApp : +221 77 531 35 48</a>
+    <a href="https://wa.me/221775313548?text=Bonjour%20Bokk%2C%20" target="_blank" rel="noopener" style="color:var(--green);font-weight:600">Nous écrire sur WhatsApp : +221 77 531 35 48</a>
     <span>Bokk met en relation des conducteurs et des hôtes pour la mise à disposition d'un emplacement de stationnement avec accès à une prise électrique. Dakar, Sénégal.</span>
   </div>
 </footer>
