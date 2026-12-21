@@ -369,7 +369,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 const BOKK = {
   supabaseUrl: "https://ejafbfzzartqeawwfsox.supabase.co",
   supabaseKey: "sb_publishable_PZJXSWMX_QKTU4L860I-oA_Icz8pBmP", // clé publique, prévue pour le navigateur
-  androidUrl: "" // lien du fichier .apk, puis du Play Store. Vide : « Bientôt disponible »
+  androidUrl: "https://expo.dev/artifacts/eas/MvXed5ce7HiARXme6J1DjJOuj1w9b-hiHX9SxLK00h0.apk" // APK bêta 1.0.0 (build Expo 9e79d937, 21/12/2026). Plus tard : lien Play Store. Vide : « Bientôt disponible »
 };
 
 // Simulateur de gains hôte
@@ -387,8 +387,8 @@ simH.addEventListener("input", simuler); simT.addEventListener("input", simuler)
 if (BOKK.androidUrl) {
   const a = document.getElementById("dl-android");
   a.href = BOKK.androidUrl; a.removeAttribute("aria-disabled");
-  a.querySelector("span").textContent = "Télécharger pour Android";
-  document.getElementById("dl-note").textContent = "Gratuit. Si votre téléphone le demande, autorisez l'installation depuis votre navigateur.";
+  a.querySelector("span").textContent = "Télécharger l'app Android (Version Bêta)";
+  document.getElementById("dl-note").textContent = "Installation directe sur Android : autorisez l'installation depuis votre navigateur si demandé.";
 }
 
 // Formulaires vers Supabase : insertion seule, aucune lecture possible depuis le site
