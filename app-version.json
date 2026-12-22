@@ -1,7 +1,7 @@
 {
   "version": "1.0.2",
   "versionCode": 3,
-  "minVersionCode": 3,
+  "minVersionCode": 1,
   "url": "https://expo.dev/artifacts/eas/qiOVm6r-y-1X_zQ9QlITTNWWQIWu487iisx7NXIw7EQ.apk",
-  "message": "Nouvelle version de Bokk (1.0.2) : espace admin, messages plus clairs pour les hôtes. Mettez à jour pour continuer."
+  "message": "Une nouvelle version de Bokk (1.0.2) est disponible : espace admin et messages plus clairs pour les hôtes."
 }
