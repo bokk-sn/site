@@ -37,7 +37,8 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 nav{display:flex;gap:clamp(12px,3vw,28px);align-items:center;flex-wrap:wrap}
 nav a{text-decoration:none;font-weight:500;font-size:15px}
 nav .btn{min-height:44px;padding:0 18px;background:var(--green);color:#fff}
-@media(max-width:640px){nav a:not(.btn){display:none}}
+nav a.connexion{font-weight:700;color:#0F6B4F;padding:8px 2px}
+@media(max-width:640px){nav a:not(.btn):not(.connexion){display:none}}
 </style>
 <header>
   <div class="wrap">
@@ -46,6 +47,7 @@ nav .btn{min-height:44px;padding:0 18px;background:var(--green);color:#fff}
       <a href="#conducteurs">Conducteurs</a>
       <a href="#hotes">Hôtes</a>
       <a href="#confiance">Paiement et sécurité</a>
+      <a class="connexion" href="/app/compte">Connexion</a>
       <a class="btn" href="#rejoindre">Rejoindre Bokk</a>
     </nav>
   </div>
