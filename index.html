@@ -47,7 +47,7 @@ nav a.connexion{font-weight:700;color:#0F6B4F;padding:8px 2px}
       <a href="#conducteurs">Conducteurs</a>
       <a href="#hotes">Hôtes</a>
       <a href="#confiance">Paiement et sécurité</a>
-      <a class="connexion" href="/app/compte">Connexion</a>
+      <a class="connexion" href="/app/compte?bienvenue=non">Connexion</a>
       <a class="btn" href="#rejoindre">Rejoindre Bokk</a>
     </nav>
   </div>
@@ -72,8 +72,8 @@ nav a.connexion{font-weight:700;color:#0F6B4F;padding:8px 2px}
       <h1>Rechargez chez un voisin.</h1>
       <p>Bokk vous trouve une prise près de vous, chez un commerçant, un garage ou un particulier. Vous réservez, vous payez avec Wave ou Orange Money, vous branchez.</p>
       <div class="ctas">
-        <a class="btn a" href="#proposer">Proposer ma prise (gagner de l'argent)</a>
-        <a class="btn b" href="#trouver">Trouver une prise</a>
+        <a class="btn a" href="/app/login?next=%2Fhost&amp;mode=inscription">Proposer ma prise (gagner de l'argent)</a>
+        <a class="btn b" href="/app/?bienvenue=non">Trouver une prise</a>
       </div>
       <small>Lancement à Dakar. Motos, tricycles et voitures électriques.</small>
     </div>
@@ -197,7 +197,7 @@ nav a.connexion{font-weight:700;color:#0F6B4F;padding:8px 2px}
         <li>Chaque prise est vérifiée par l'équipe Bokk avant d'apparaître sur la carte.</li>
         <li>Vos gains vous sont versés chaque semaine sur Wave ou Orange Money.</li>
       </ul>
-      <a class="btn" href="#proposer">Proposer ma prise</a>
+      <a class="btn" href="/app/login?next=%2Fhost&amp;mode=inscription">Proposer ma prise</a>
     </div>
     <div class="share sim">
       <p class="sim-t">Combien pouvez-vous gagner ?</p>
@@ -343,9 +343,16 @@ form .btn{background:var(--green);color:#fff;border:0;cursor:pointer;width:100%}
         <span>Bientôt disponible</span>
       </a>
       <p class="note" id="dl-note">L'application arrive. Inscrivez-vous plus haut pour recevoir le lien sur WhatsApp.</p>
+      <p class="iphone"><a href="/app/?bienvenue=non">Sur iPhone ? Utilisez Bokk directement ici</a></p>
+      <p class="note">Sur iPhone, dans Safari : bouton Partager, puis « Sur l'écran d'accueil ». Bokk s'ouvre ensuite comme une application.</p>
     </div>
   </div>
 </section>
+
+<style>
+.android .iphone{margin:14px 0 4px;font-size:17px;font-weight:700}
+.android .iphone a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+</style>
 
 <style>
 footer{padding-block:36px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
